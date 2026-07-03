@@ -1,0 +1,37 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'roboto';
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    height: 800px;
+    background-color: #1F2937;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.boxes {
+    height: 800px;
+}
+
+.quote {
+    height: 800px;
+    background-color: #e5e7eb;
+}
+
+.sign-up {
+    height: 80px;
+}
+
+.footer {
+    height: 80px;
+    background-color: #1F2937;  
+}
